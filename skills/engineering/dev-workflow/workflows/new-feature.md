@@ -20,7 +20,7 @@ Read the relevant real files and present a **Landscape Map** only:
 - Reusable modules, shared helpers, and DB/API/test conventions.
 - **Coupling touchpoints:** every existing area this new feature must connect to (routes, auth, config, tables, queues, shared types).
 
-**Gate (`Human-First Gate`):** Stop here. Ask the user to propose the data shape, module seams, and end-to-end flow. If the user asks for suggestions, present 2–3 contrasting designs with concrete tradeoffs (drawing on `codebase-design` / `DESIGN-IT-TWICE`) and let them choose.
+**Gate (`Human-First Gate`):** Stop here. Ask the user to propose the data shape, module seams, and end-to-end flow. If the user asks for suggestions, present 2–3 contrasting designs with concrete tradeoffs (drawing on [`codebase-design`](../../codebase-design/SKILL.md) / [`DESIGN-IT-TWICE`](../../codebase-design/DESIGN-IT-TWICE.md)) and let them choose. This applies in place of `DESIGN-IT-TWICE`'s closing recommendation: give one only if the user asks.
 
 ## Phase 3 — Blueprint
 

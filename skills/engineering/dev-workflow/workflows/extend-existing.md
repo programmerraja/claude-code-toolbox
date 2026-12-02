@@ -14,7 +14,7 @@ Ask clarifying questions for any ambiguity; do not guess.
 
 Apply **Familiarity Check** (if the user already knows how the existing flow works, confirm only the specific coupling points/callers they want checked, or skip straight to the gate).
 
-Read the real code and trace the existing flow end-to-end (following `explainer` discipline: real function, table, column, and queue names; concrete shapes for complex payloads):
+Read the real code and trace the existing flow end-to-end (following [`explainer`](../../explainer/SKILL.md) discipline: real function, table, column, and queue names; concrete shapes for complex payloads):
 - **Current execution flow:** entry points, call chain (`file:fn -> file:fn`), and DB/side-effect boundaries.
 - **Coupling points:** shared tables, implicit ordering, and every caller depending on current return shapes or side effects.
 - **Chesterton's Fences:** non-obvious guards, retry/idempotency keys, or legacy constraints that must not be casually broken.

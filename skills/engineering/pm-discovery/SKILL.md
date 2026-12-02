@@ -42,7 +42,7 @@ Scope any exploration to the feature area, not the whole repo. Look at:
 
 For broad scans, use an explore subagent. Use real names, real flows, and real data shapes. Trace what happens, not what the names suggest.
 
-Build the **Existing System Brief** as your own working notes. Show it to the user only when they don't know the system or ask for it. Otherwise, show a short confirmation (under 10 lines) covering what is already covered, what is partial, and what is unclear. Use this format for the full brief:
+Build the **Existing System Brief** as your own working notes. Show it to the user only when they don't know the system or ask for it. Otherwise, show a short confirmation covering only what is already covered, what is partial, and what is unclear. Use this format for the full brief:
 
 ```
 ## What Exists
@@ -137,7 +137,7 @@ Include regulatory, compliance, and data-privacy risks when the domain requires 
 
 ## Phase 6: Build a Prototype (Optional)
 
-Only if the user asks for a prototype, use the `prototype` skill and build it.
+Only if the user asks for a prototype, use the `prototype` skill and build it. Within this workflow, leave the prototype uncommitted and skip creating or updating issues unless the user asks.
 
 ## Phase 7: Draft the Spec
 
@@ -204,7 +204,7 @@ Status: Draft | Owner: <user> | Date: <YYYY-MM-DD>
 
 1. Apply the user's edits to the spec file.
 2. Confirm the final status is `Approved` only after the user says so.
-3. Summarize in chat: the Problem Statement, what already exists, the chosen angle, the top 3 risks, and the open questions still needing an owner. Keep it under 15 lines.
+3. Summarize in chat: the Problem Statement, what already exists, the chosen angle, the top 3 risks, and the open questions still needing an owner. Keep it short enough to scan; the spec holds the detail.
 
 ## Rules
 

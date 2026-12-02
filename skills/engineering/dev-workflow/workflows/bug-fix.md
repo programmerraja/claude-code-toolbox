@@ -1,6 +1,6 @@
 # Workflow: Fixing a Bug in an Existing Feature
 
-Prove the real root cause with evidence before changing code, keep the failure chain in the user's mental map, and lock in a regression test. Composes with `sherlock-holmes`.
+Prove the real root cause with evidence before changing code, keep the failure chain in the user's mental map, and lock in a regression test. Composes with [`sherlock-holmes`](../../sherlock-holmes/SKILL.md); read it before Phase 3.
 
 ## Phase 1 — Pin Down Symptom & Reproduction
 

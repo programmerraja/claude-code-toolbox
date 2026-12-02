@@ -21,8 +21,6 @@ Read **only** the matching workflow file and execute its phases in order:
 | **Bug fix** | Broken behavior, wrong output, error, regression, or unexpected state | [`workflows/bug-fix.md`](workflows/bug-fix.md) |
 | **Performance** | Slow latency, high CPU/memory, heavy DB queries, throughput bottleneck | [`workflows/performance.md`](workflows/performance.md) |
 
----
-
 ## Shared Mechanics
 
 Every workflow references these six mechanics by name. Apply them identically across all workflows.
@@ -68,7 +66,7 @@ Critique the user's Blueprint against the real codebase — still writing zero i
 
 - **Codebase fit:** existing helpers/patterns to reuse, naming conventions, affected callers or contracts.
 - **Blind spots:** missing edge cases, nulls/empties, retries, idempotency, race conditions, transaction or error boundaries.
-- **Seams and depth:** apply `codebase-design` vocabulary — flag shallow pass-throughs, misplaced responsibilities, or leaky interfaces.
+- **Seams and depth:** apply the vocabulary in [`codebase-design`](../codebase-design/SKILL.md) — flag shallow pass-throughs, misplaced responsibilities, or leaky interfaces.
 - **Alternative (only if materially cleaner):** pitch as a tradeoff ("X vs. your Y, because Z") and let the user decide.
 
 **Gate:** Wait for the user to adjust or explicitly approve the Blueprint before editing any code.
@@ -77,7 +75,7 @@ Critique the user's Blueprint against the real codebase — still writing zero i
 
 Implement every approved in-file pseudocode stub into clean, idiomatic production code and tests:
 
-- Preserve the user's exact **file paths**, **stubbed function names**, and **call order**. until it was if you have better suggestion propose to them
+- Preserve the user's exact **file paths**, **stubbed function names**, and **call order**. If you see a better option, propose it before changing any of them.
 - Replace temporary pseudocode/TODO markers with real implementation (keep comments only where a non-obvious *why* remains useful).
 - **Structural deviations** — creating/splitting/renaming a file, renaming a stubbed/exported function, shifting ownership across files, or changing the call order — require **pausing and asking the user first**, stating the concrete constraint discovered and the proposed adjustment.
 - Run the repo's relevant checks (types, lint, tests) before reporting completion.

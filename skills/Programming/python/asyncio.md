@@ -1,4 +1,6 @@
-Here’s a **senior-level asyncio checklist** focused on the failure modes and performance traps that tend to appear in real services—not just syntax.
+# Asyncio checklist
+
+Failure modes and performance traps that appear in real asyncio services.
 
 ## 1. Start with the right execution model
 
