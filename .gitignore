@@ -145,3 +145,4 @@ vite.config.ts.timestamp-*
 # Local credentials and exported session data
 proxy/.credentials.json
 cursor-session-editor/user-messages-by-repo.json
+.serena

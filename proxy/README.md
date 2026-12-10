@@ -228,7 +228,7 @@ Provide this setup script to them so they inject this straight into their shell 
 
 ```bash
 # Point to your custom Node.js Proxy!
-export ANTHROPIC_BASE_URL="http://ip-of-your-nodejs-proxy.com"
+export ANTHROPIC_BASE_URL="http://localhost:3000"
 export ANTHROPIC_API_KEY="Friend-1-Secret-Key"
 
 # 1. Block firstParty Event Logging
