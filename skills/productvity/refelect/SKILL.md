@@ -243,10 +243,3 @@ digraph reflecting {
     summary -> done;
 }
 ```
-
-## References
-
-- Use `writing-claude-md` for laws
-- Use `writing-skills` for capabilities
-- Use `writing-rules` for conventions
-- Use `agent-architect` for classification help
